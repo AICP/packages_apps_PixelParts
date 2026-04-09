@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-package org.evolution.pixelparts;
+package com.aicp.pixelparts;
 
 import android.app.Activity;
 import android.content.ComponentName;
@@ -14,10 +14,10 @@ import android.provider.Settings;
 import android.service.quicksettings.TileService;
 import android.util.Log;
 
-import org.evolution.pixelparts.autohbm.AutoHbmActivity;
-import org.evolution.pixelparts.autohbm.AutoHbmTileService;
-import org.evolution.pixelparts.pixeltorch.PixelTorchActivity;
-import org.evolution.pixelparts.pixeltorch.PixelTorchTileService;
+import com.aicp.pixelparts.autohbm.AutoHbmActivity;
+import com.aicp.pixelparts.autohbm.AutoHbmTileService;
+import com.aicp.pixelparts.pixeltorch.PixelTorchActivity;
+import com.aicp.pixelparts.pixeltorch.PixelTorchTileService;
 
 public final class TileHandlerActivity extends Activity {
     private static final String TAG = "TileHandlerActivity";
