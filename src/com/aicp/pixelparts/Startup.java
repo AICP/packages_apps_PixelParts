@@ -3,22 +3,22 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.evolution.pixelparts;
+package com.aicp.pixelparts;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
-import org.evolution.pixelparts.autohbm.AutoHbmActivity;
-import org.evolution.pixelparts.autohbm.AutoHbmFragment;
-import org.evolution.pixelparts.autohbm.AutoHbmTileService;
-import org.evolution.pixelparts.pixeltorch.PixelTorchActivity;
-import org.evolution.pixelparts.pixeltorch.PixelTorchFragment;
-import org.evolution.pixelparts.pixeltorch.PixelTorchButtonService;
-import org.evolution.pixelparts.pixeltorch.PixelTorchTileService;
-import org.evolution.pixelparts.saturation.SaturationFragment;
-import org.evolution.pixelparts.utils.ComponentUtils;
-import org.evolution.pixelparts.utils.FileUtils;
+import com.aicp.pixelparts.autohbm.AutoHbmActivity;
+import com.aicp.pixelparts.autohbm.AutoHbmFragment;
+import com.aicp.pixelparts.autohbm.AutoHbmTileService;
+import com.aicp.pixelparts.pixeltorch.PixelTorchActivity;
+import com.aicp.pixelparts.pixeltorch.PixelTorchFragment;
+import com.aicp.pixelparts.pixeltorch.PixelTorchButtonService;
+import com.aicp.pixelparts.pixeltorch.PixelTorchTileService;
+import com.aicp.pixelparts.saturation.SaturationFragment;
+import com.aicp.pixelparts.utils.ComponentUtils;
+import com.aicp.pixelparts.utils.FileUtils;
 
 public class Startup extends BroadcastReceiver {
 
