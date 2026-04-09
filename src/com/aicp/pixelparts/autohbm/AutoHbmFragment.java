@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.evolution.pixelparts.autohbm;
+package com.aicp.pixelparts.autohbm;
 
 import android.content.Context;
 import android.content.Intent;
@@ -29,10 +29,10 @@ import androidx.preference.PreferenceManager;
 import com.android.settingslib.widget.MainSwitchPreference;
 import com.android.settingslib.widget.UsageProgressBarPreference;
 
-import org.evolution.pixelparts.Constants;
-import org.evolution.pixelparts.CustomSeekBarPreference;
-import org.evolution.pixelparts.R;
-import org.evolution.pixelparts.utils.TileUtils;
+import com.aicp.pixelparts.Constants;
+import com.aicp.pixelparts.CustomSeekBarPreference;
+import com.aicp.pixelparts.R;
+import com.aicp.pixelparts.utils.TileUtils;
 
 public class AutoHbmFragment extends PreferenceFragmentCompat
         implements OnCheckedChangeListener, SensorEventListener, Preference.OnPreferenceChangeListener {

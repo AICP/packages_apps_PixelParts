@@ -3,13 +3,13 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.evolution.pixelparts.pixeltorch;
+package com.aicp.pixelparts.pixeltorch;
 
 import android.content.SharedPreferences;
 import android.hardware.camera2.CameraAccessException;
 import android.hardware.camera2.CameraManager;
 
-import org.evolution.pixelparts.Constants;
+import com.aicp.pixelparts.Constants;
 
 public class PixelTorchHelper {
 
