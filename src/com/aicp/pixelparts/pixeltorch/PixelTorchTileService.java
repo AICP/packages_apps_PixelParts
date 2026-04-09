@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.evolution.pixelparts.pixeltorch;
+package com.aicp.pixelparts.pixeltorch;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -13,8 +13,8 @@ import android.service.quicksettings.TileService;
 
 import androidx.preference.PreferenceManager;
 
-import org.evolution.pixelparts.Constants;
-import org.evolution.pixelparts.R;
+import com.aicp.pixelparts.Constants;
+import com.aicp.pixelparts.R;
 
 public class PixelTorchTileService extends TileService {
 

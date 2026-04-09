@@ -13,7 +13,7 @@
 - Clone this repository to packages/apps/PixelParts directory in your AOSP build tree:
 
 ```
-croot && git clone https://github.com/Evolution-X-Devices/packages_apps_PixelParts packages/apps/PixelParts
+croot && git clone https://github.com/AICP/packages_apps_PixelParts packages/apps/PixelParts
 ```
 
 - Include the app during compilation by adding the following to device-*.mk:
@@ -25,7 +25,7 @@ croot && git clone https://github.com/Evolution-X-Devices/packages_apps_PixelPar
 include packages/apps/PixelParts/device.mk
 ```
 
-This line includes the [device.mk](https://github.com/Evolution-XYZ-Devices/packages_apps_PixelParts/blob/udc/device.mk) file from the PixelParts repository, which will add the PixelParts application, its initialization script (init.rc), and the necessary security policies (sepolicies) to your AOSP build during compilation.
+This line includes the [device.mk](https://github.com/AICP/packages_apps_PixelParts/blob/udc/device.mk) file from the PixelParts repository, which will add the PixelParts application, its initialization script (init.rc), and the necessary security policies (sepolicies) to your AOSP build during compilation.
 
 ## Testing changes
 
