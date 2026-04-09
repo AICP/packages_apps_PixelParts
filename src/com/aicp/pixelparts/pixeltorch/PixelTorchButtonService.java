@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.evolution.pixelparts.pixeltorch;
+package com.aicp.pixelparts.pixeltorch;
 
 import android.accessibilityservice.AccessibilityService;
 import android.content.Context;
