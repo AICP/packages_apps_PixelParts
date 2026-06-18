@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2023-2024 The Evolution X Project
+                   2016-2022 crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pixel_parts_title">Pixel Parts</string>
+    <string name="kernel_node_access_error">Kernelknotenzugriff fehlgeschlagen! Bitte stellen Sie sicher, dass der angegebene Pfad für die sysfs- oder procfs-Attribute korrekt sind, die entsprechenden Berechtigungen vorhanden sind und die SELinux-Richtlinien korrekt konfiguriert sind.</string>
+    <string name="kernel_node_returned_value_unknown">Keine String-Ressource für den vom Knoten zurückgegebenen Wert gefunden.</string>
+    <string name="tile_add">Kachel hinzufügen</string>
+    <string name="tile_added">Kachel hinzugefügt</string>
+    <string name="tile_not_added">Kachel nicht hinzugefügt</string>
+    <string name="tile_already_added">Kachel bereits hinzugefügt</string>
+    <string name="tile_on">An</string>
+    <string name="tile_off">Aus</string>
+    <string name="tile_camera_in_use">Kamera wird verwendet</string>
+    <string name="pixel_torch_title">Pixel Taschenlampe</string>
+    <string name="pixel_torch_summary">Eine konfigurierbare Kachel für Taschenlampe und Lautstärketasten</string>
+    <string name="pixel_torch_cycle_modes_title">Wechselmodus</string>
+    <string name="pixel_torch_cycle_modes_summary">Wechseln zwischen vordefinierten Stärkestufen</string>
+    <string name="pixel_torch_state">Zustand: %d</string>
+    <string name="pixel_torch_first_click_title">Erster Klick</string>
+    <string name="pixel_torch_second_click_title">Zweiter Klick</string>
+    <string name="pixel_torch_third_click_title">Dritter Klick</string>
+    <string name="pixel_torch_button_service_title">Wechsel über Lautstärketasten</string>
+    <string name="pixel_torch_button_service_summary">Taschenlampe ein-/ausschalten, wenn beide Lautstärketasten gleichzeitig gedrückt werden</string>
+    <string name="pixel_torch_button_service_description">Dieser Ereignisdienst überwacht das Drücken die Lautstärketasten, um die Taschenlampe umzuschalten. Dieser Dienst sammelt keine Daten von Ihrem Gerät.\n\nDas Aktivieren der Verknüpfung \"Volume-Taste halten\" auf dieser Seite überschreibt vorgenannten Dienst, wodurch dieser nicht funktioniert.\n\nDer Dienst funktioniert ebenfalls nicht, wenn der Bildschirm ausgeschaltet ist und Ton abgespielt wird (unabhängig vom Ausgabegerät).</string>
+    <string name="auto_hbm_title">Automatisches HBM</string>
+    <string name="auto_hbm_main_switch_title">Automatischen Hohen Helligkeitsmodus verwenden</string>
+    <string name="auto_hbm_summary">Automatisch Hohen Helligkeitsmodus auf Basis der Sonnenlichtintensität aktivieren (Lux)</string>
+    <string name="auto_hbm_threshold_title">Helligkeitsgrenze</string>
+    <string name="auto_hbm_threshold_summary">Legt die Schwelle der Lichtintensität in,, Lux\"-einheiten fest, bei welcher der HBM aktiviert wird</string>
+    <string name="auto_hbm_enable_time_title">Aktivierungszeit</string>
+    <string name="auto_hbm_enable_time_summary">Dauer in Sekunden, in denen der Lichtschwellenwert kontinuierlich erreicht werden muss, um den HBM zu aktivieren</string>
+    <string name="auto_hbm_disable_time_title">Deaktivierungszeit</string>
+    <string name="auto_hbm_disable_time_summary">Dauer in Sekunden bis der HBM deaktiviert wird, wenn der Lichtschwellenwert unter das festgelegte Niveau fällt</string>
+    <string name="saturation_title">Sättigung</string>
+    <string name="saturation_summary">Die Sättigungsstufe des Displays steuern</string>
+    <string name="saturation_footer_summary">Das Ändern des Farbmodus in den Anzeigeeinstellungen überschreibt die Sättigungsstufe, diese muss somit erneut angewendet werden.</string>
+    <string name="custom_seekbar_value">Wert: <xliff:g id="v">%s</xliff:g></string>
+    <string name="custom_seekbar_default_value">standardmäßig</string>
+    <string name="custom_seekbar_default_value_to_set">Standardwert: <xliff:g id="v">%s</xliff:g>\nZum Einstellen lange gedrückt halten</string>
+    <string name="custom_seekbar_default_value_is_set">Standardwert ist gesetzt</string>
+    <string name="image_preview_content_description">Vorschau</string>
+    <string name="image_preview_next_page_content_description">Weiter</string>
+    <string name="image_preview_previous_page_content_description">Zurück</string>
+</resources>
